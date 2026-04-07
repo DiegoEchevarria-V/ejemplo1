@@ -8,14 +8,14 @@ public class NumeroMayor {
         
         int n1, n2, n3, mayor;
 
-        System.out.println("Ingresa n1: ");
+       
         n1 = teclado.nextInt();
         
-        System.out.println("Ingresa n2: ");
-        n2 = teclado.nextInt();
+       
+       
         
         System.out.println("Ingresa n3: ");
-        n3 = teclado.nextInt();
+        
         
         
         if( n1 > n2 && n1 > n3){
@@ -28,6 +28,7 @@ public class NumeroMayor {
             }            
         }
         System.out.println("El mayor es: "+ mayor);
+        System.out.println("hola a todos los que ven el video");
         
     }
 }
